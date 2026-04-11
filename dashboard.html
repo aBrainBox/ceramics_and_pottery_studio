@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dashboard | ⌘ Clay &amp; Kiln</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700&family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body class="dash-page">
+    <div class="dash">
+      <aside class="dash__sidebar">
+        <a href="index.html" class="logo">
+          <span class="logo__mark" aria-hidden="true">⌘</span>
+          Clay &amp; Kiln
+        </a>
+        <nav aria-label="Member">
+          <ul class="dash__nav">
+            <li>
+              <a href="dashboard.html#overview"><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M3.75 6A2.25 2.25 0 016 3.75h2.25A2.25 2.25 0 0110.5 6v2.25a2.25 2.25 0 01-2.25 2.25H6a2.25 2.25 0 01-2.25-2.25V6zM13.5 15.75a2.25 2.25 0 012.25-2.25H18a2.25 2.25 0 012.25 2.25V18A2.25 2.25 0 0118 20.25h-2.25A2.25 2.25 0 0113.5 18v-2.25z" /></svg> Dashboard</a>
+            </li>
+            <li>
+              <a href="membership.html"><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75L11.25 15 15 9.75m-3-7.036A11.959 11.959 0 013.598 6 11.99 11.99 0 003 9.749c0 5.592 3.824 10.29 9 11.623 5.176-1.332 9-6.03 9-11.622 0-1.31-.21-2.571-.598-3.751h-.152c-3.196 0-6.1-1.248-8.25-3.285z" /></svg> My membership</a>
+            </li>
+            <li>
+              <a href="dashboard.html#kiln"><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M12 6v6h4.5m4.5 0a9 9 0 11-18 0 9 9 0 0118 0z" /></svg> Book kiln time</a>
+            </li>
+            <li>
+              <a href="classes.html"><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M4.26 10.147a60.436 60.436 0 00-.491 6.347A48.627 48.627 0 0112 20.904a48.627 48.627 0 018.232-4.41 60.46 60.46 0 00-.491-6.347m-15.482 0a50.57 50.57 0 0022.94-.91l.01-.01c.95-.45 1.75-1.15 2.35-2.05l.01-.01a47.88 47.88 0 00-5.07-5.07l-.01.01c-.9-.6-1.9-1.05-2.95-1.35" /></svg> My classes</a>
+            </li>
+            <li>
+              <a href="dashboard.html#payments"><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M2.25 18.75a60.07 60.07 0 0115.797 2.101c.727.198 1.453-.342 1.453-1.096V18.75M3.75 4.5v.75A.75.75 0 013 6h-.75m0 0v-.375c0-.621.504-1.125 1.125-1.125H20.25M2.25 6v9m18-10.5v.75c0 .414.336.75.75.75h.75m-1.5-1.5h.375c.621 0 1.125.504 1.125 1.125v9.75c0 .621-.504 1.125-1.125 1.125h-.375m1.5-1.5H21a.75.75 0 00-.75.75v.75m0 0H3.75m0 0h-.375a1.125 1.125 0 01-1.125-1.125V15m1.5 1.5v-.75A.75.75 0 003 15h-.75M15 10.5a3 3 0 11-6 0 3 3 0 016 0z" /></svg> Payments &amp; invoices</a>
+            </li>
+            <li>
+              <a href="dashboard.html#messages"><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M8.625 12a.375.375 0 11-.75 0 .375.375 0 01.75 0zm0 0H8.25m4.5 0a.375.375 0 11-.75 0 .375.375 0 01.75 0zm0 0H12m4.5 0a.375.375 0 11-.75 0 .375.375 0 01.75 0zm0 0h-.375M21 12c0 4.556-4.03 8.25-9 8.25a9.764 9.764 0 01-2.555-.337A5.972 5.972 0 015.41 20.97a5.969 5.969 0 01-.474-.065 4.48 4.48 0 00.978-2.025c.09-.457-.133-.901-.467-1.226C3.93 16.178 3 14.189 3 12c0-4.556 4.03-8.25 9-8.25s9 3.694 9 8.25z" /></svg> Messages</a>
+            </li>
+            <li>
+              <a href="dashboard.html#settings"><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M9.594 3.94c.09-.542.56-.94 1.11-.94h2.593c.55 0 1.02.398 1.11.94l.213 1.281c.063.374.313.686.645.87.074.04.147.083.22.127.324.196.72.257 1.075.124l1.217-.456a1.125 1.125 0 011.37.49l1.296 2.247a1.125 1.125 0 01-.26 1.431l-1.003.827c-.293.24-.438.613-.431.992a6.759 6.759 0 010 .255c-.007.378.138.75.43.99l1.005.828c.424.35.534.954.26 1.43l-1.298 2.247a1.125 1.125 0 01-1.369.491l-1.217-.456c-.355-.133-.75-.072-1.076.124a6.57 6.57 0 01-.22.128c-.331.183-.581.495-.644.869l-.213 1.28c-.09.543-.56.941-1.11.941h-2.594c-.55 0-1.02-.398-1.11-.94l-.213-1.281c-.062-.374-.312-.686-.644-.87a6.52 6.52 0 01-.22-.127c-.325-.196-.72-.257-1.076-.124l-1.217.456a1.125 1.125 0 01-1.369-.49l-1.297-2.247a1.125 1.125 0 01.26-1.431l1.004-.827c.292-.24.437-.613.43-.992a6.932 6.932 0 010-.255c.007-.378-.138-.75-.43-.99l-1.004-.828a1.125 1.125 0 01-.26-1.43l1.297-2.247a1.125 1.125 0 011.37-.491l1.216.456c.356.133.751.072 1.076-.124.072-.044.146-.087.22-.128.332-.183.582-.495.644-.869l.214-1.281z" /><path stroke-linecap="round" stroke-linejoin="round" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z" /></svg> Settings</a>
+            </li>
+            <li>
+              <a href="login.html"><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M15.75 9V5.25A2.25 2.25 0 0013.5 3h-6a2.25 2.25 0 00-2.25 2.25v13.5A2.25 2.25 0 007.5 21h6a2.25 2.25 0 002.25-2.25V15M12 9l-3 3m0 0l3 3m-3-3h12.75" /></svg> Logout</a>
+            </li>
+          </ul>
+        </nav>
+      </aside>
+      <div class="dash__main">
+        <header class="dash__top">
+          <p class="dash__welcome">Welcome back, Surya 👋</p>
+          <div class="dash__icons">
+            <button type="button" class="icon-btn" aria-label="Notifications">
+              <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" width="22" height="22"><path stroke-linecap="round" stroke-linejoin="round" d="M14.857 17.082a23.848 23.848 0 005.454-1.31A8.967 8.967 0 0118 9.75v-.7V9A6 6 0 006 9v.75a8.967 8.967 0 01-2.312 6.022c1.733.64 3.56 1.085 5.455 1.31m5.714 0a24.255 24.255 0 01-5.714 0m5.714 0a3 3 0 11-5.714 0" /></svg>
+            </button>
+            <a class="icon-btn" href="dashboard.html#settings" aria-label="Profile"><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" width="22" height="22"><path stroke-linecap="round" stroke-linejoin="round" d="M15.75 6a3.75 3.75 0 11-7.5 0 3.75 3.75 0 017.5 0zM4.501 20.118a7.5 7.5 0 0114.998 0A17.933 17.933 0 0112 21.75c-2.676 0-5.216-.584-7.499-1.632z" /></svg></a>
+            <button type="button" class="icon-btn" data-rtl-toggle aria-label="Toggle RTL">
+              <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" width="22" height="22"><path stroke-linecap="round" stroke-linejoin="round" d="M10.5 21l5.25-11.25L21 21m-9-3h7.5M3 5.621a48.474 48.474 0 016-.371m0 0c1.12 0 2.233.038 3.334.114M9 5.25v13.5m8.5-13.5v13.5" /></svg>
+            </button>
+            <button type="button" class="icon-btn" data-theme-toggle aria-label="Toggle dark mode">
+              <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" width="22" height="22"><path stroke-linecap="round" stroke-linejoin="round" d="M21.752 15.002A9.718 9.718 0 0118 15.75c-5.385 0-9.75-4.365-9.75-9.75 0-1.33.266-2.597.748-3.752A9.753 9.753 0 003 11.25C3 16.635 7.365 21 12.75 21a9.753 9.753 0 009.002-5.998z" /></svg>
+            </button>
+          </div>
+        </header>
+        <div class="dash__content">
+          <section id="overview" class="dash-section" style="border-top: none; margin-top: 0; padding-top: 0">
+            <h2 class="sr-only">Overview</h2>
+            <div class="dash-grid">
+              <article class="card" style="text-align: center">
+                <img class="card__img" style="aspect-ratio: 16/10; max-height: 140px; object-fit: cover" src="image/WhatsApp Image 2026-04-11 at 12.03.59 AM.jpeg" alt="Pottery class overhead" width="600" height="375" />
+                <h3 class="card__title">Membership status</h3>
+                <p style="margin: 0"><strong>Studio Member</strong></p>
+                <p style="font-size: 0.9rem; margin: 0">Renews <time datetime="2026-05-01">1 May 2026</time></p>
+              </article>
+              <article class="card" style="text-align: center">
+                <img class="card__img" style="aspect-ratio: 16/10; max-height: 140px; object-fit: cover" src="image/WhatsApp Image 2026-04-11 at 12.03.59 AM (1).jpeg" alt="Studio work in progress" width="600" height="375" />
+                <h3 class="card__title">Upcoming kiln bookings</h3>
+                <p style="margin: 0">Bisque · Sat 08:00</p>
+                <p style="font-size: 0.9rem; margin: 0">Glaze · Wed 19:00</p>
+              </article>
+              <article class="card" style="text-align: center">
+                <img class="card__img" style="aspect-ratio: 16/10; max-height: 140px; object-fit: cover" src="image/WhatsApp Image 2026-04-11 at 12.03.59 AM (2).jpeg" alt="Hands on clay" width="600" height="375" />
+                <h3 class="card__title">Classes enrolled</h3>
+                <p style="margin: 0">Wheel Foundations</p>
+                <p style="font-size: 0.9rem; margin: 0">Glaze Lab · waitlisted</p>
+              </article>
+            </div>
+
+            <div class="grid grid--2" style="margin: 1rem 0">
+              <article class="card">
+                <h3 class="card__title">Recent activity</h3>
+                <ul style="text-align: start; color: var(--color-muted); margin: 0; padding-left: 1.1rem; font-size: 0.95rem">
+                  <li>Kiln load checked in · 2 days ago</li>
+                  <li>Class reminder · Wheel Foundations</li>
+                  <li>Invoice #1042 paid</li>
+                </ul>
+              </article>
+              <article class="card">
+                <h3 class="card__title">Notes &amp; reminders</h3>
+                <p style="text-align: start; margin: 0; font-size: 0.95rem; color: var(--color-muted)">Label greenware for Saturday bisque before 18:00. Ask desk for cone 5 test tiles.</p>
+              </article>
+            </div>
+
+            <div class="grid grid--2">
+              <article class="card">
+                <h3 class="card__title">Upcoming classes &amp; kiln slots</h3>
+                <table class="schedule" style="margin-top: 0.75rem">
+                  <thead>
+                    <tr>
+                      <th>When</th>
+                      <th>What</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td>Sat 10:00</td>
+                      <td>Wheel Foundations</td>
+                    </tr>
+                    <tr>
+                      <td>Sat 08:00</td>
+                      <td>Bisque kiln</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </article>
+              <article class="card">
+                <h3 class="card__title">Payment snapshot</h3>
+                <p style="text-align: start; margin: 0 0 0.5rem; font-size: 0.95rem"><strong>Next:</strong> ₹4,900 · due 1 May 2026</p>
+                <p style="text-align: start; margin: 0; font-size: 0.9rem; color: var(--color-muted)">Last: ₹4,900 paid · 1 Apr 2026</p>
+                <p style="text-align: start; margin-top: 0.75rem; font-size: 0.9rem"><a href="dashboard.html#payments">View all invoices →</a></p>
+              </article>
+            </div>
+          </section>
+
+          <section id="kiln" class="dash-section" tabindex="-1">
+            <h2>Book kiln time</h2>
+            <p>Reserve electric kiln slots for bisque or glaze. Loads are reviewed by staff before firing — greenware must be bone dry and signed in at the desk.</p>
+            <div class="grid grid--2" style="margin-top: 1rem">
+              <article class="card">
+                <h3 class="card__title">Request a slot</h3>
+                <form action="#" method="post">
+                  <div class="field">
+                    <label for="kiln-type">Firing type</label>
+                    <select id="kiln-type" name="kiln-type" style="width: 100%; min-height: 48px; border-radius: 10px; border: 1px solid var(--color-border); background: var(--color-surface); color: var(--color-text); padding: 0 0.85rem">
+                      <option>Bisque (cone 5)</option>
+                      <option>Glaze (cone 5)</option>
+                      <option>Test tiles only</option>
+                    </select>
+                  </div>
+                  <div class="field">
+                    <label for="kiln-date">Preferred date</label>
+                    <input id="kiln-date" name="kiln-date" type="date" />
+                  </div>
+                  <div class="field">
+                    <label for="kiln-notes">Shelf notes (optional)</label>
+                    <textarea id="kiln-notes" name="kiln-notes" rows="3" placeholder="e.g. tall vase, handle fragile"></textarea>
+                  </div>
+                  <button type="submit" class="btn btn--primary btn--block">Submit request</button>
+                </form>
+              </article>
+              <article class="card">
+                <h3 class="card__title">Upcoming kiln calendar</h3>
+                <table class="schedule" style="margin-top: 0.5rem">
+                  <thead>
+                    <tr>
+                      <th>Date</th>
+                      <th>Load</th>
+                      <th>Status</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td>12 Apr</td>
+                      <td>Bisque A</td>
+                      <td>Confirmed</td>
+                    </tr>
+                    <tr>
+                      <td>16 Apr</td>
+                      <td>Glaze B</td>
+                      <td>Pending</td>
+                    </tr>
+                    <tr>
+                      <td>22 Apr</td>
+                      <td>Bisque A</td>
+                      <td>Open</td>
+                    </tr>
+                  </tbody>
+                </table>
+                <p style="margin: 1rem 0 0; font-size: 0.9rem">Peak weeks (festivals, holidays) may limit slots — we email you if we need to move your load.</p>
+              </article>
+            </div>
+          </section>
+
+          <section id="payments" class="dash-section" tabindex="-1">
+            <h2>Payments &amp; invoices</h2>
+            <p>Download PDF receipts, update payment method, or see credit notes from class cancellations.</p>
+            <div class="grid grid--2" style="margin-top: 1rem">
+              <article class="card">
+                <h3 class="card__title">Next invoice</h3>
+                <p style="margin: 0"><strong>₹4,900</strong> · Studio Member · Monthly</p>
+                <p style="margin: 0.5rem 0 0; font-size: 0.9rem">Due 1 May 2026 · Auto-pay on file (Visa ending 4242)</p>
+                <button type="button" class="btn btn--secondary btn--block" style="margin-top: 1rem">Update payment method</button>
+              </article>
+              <article class="card">
+                <h3 class="card__title">History</h3>
+                <table class="schedule" style="margin-top: 0.5rem">
+                  <thead>
+                    <tr>
+                      <th>Invoice</th>
+                      <th>Amount</th>
+                      <th></th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td>#1042</td>
+                      <td>₹4,900</td>
+                      <td><a href="#">PDF</a></td>
+                    </tr>
+                    <tr>
+                      <td>#1031</td>
+                      <td>₹4,900</td>
+                      <td><a href="#">PDF</a></td>
+                    </tr>
+                    <tr>
+                      <td>#1018</td>
+                      <td>₹2,400</td>
+                      <td><a href="#">PDF</a></td>
+                    </tr>
+                  </tbody>
+                </table>
+              </article>
+            </div>
+          </section>
+
+          <section id="messages" class="dash-section" tabindex="-1">
+            <h2>Messages</h2>
+            <p>Studio announcements, instructor notes, and billing alerts appear here. Reply threads are archived after 90 days.</p>
+            <div class="card" style="margin-top: 1rem">
+              <ul style="list-style: none; margin: 0; padding: 0">
+                <li style="padding: 0.85rem 0; border-bottom: 1px solid var(--color-border); text-align: start">
+                  <strong style="color: var(--color-text)">Kiln · Staff</strong> — “Bisque load A moved to 08:30 Saturday. Please label shelves before 7:45.” <span style="color: var(--color-muted); font-size: 0.85rem">· 2 days ago</span>
+                </li>
+                <li style="padding: 0.85rem 0; border-bottom: 1px solid var(--color-border); text-align: start">
+                  <strong style="color: var(--color-text)">Classes · Priya N.</strong> — “Bring a small sketch for lidded forms next week.” <span style="color: var(--color-muted); font-size: 0.85rem">· 5 days ago</span>
+                </li>
+                <li style="padding: 0.85rem 0; text-align: start">
+                  <strong style="color: var(--color-text)">Billing</strong> — “Receipt #1042 sent to your email.” <span style="color: var(--color-muted); font-size: 0.85rem">· 1 Apr</span>
+                </li>
+              </ul>
+            </div>
+            <div class="field" style="margin-top: 1rem">
+              <label for="msg-reply">Reply to staff</label>
+              <textarea id="msg-reply" rows="3" placeholder="Type a message…"></textarea>
+            </div>
+            <button type="button" class="btn btn--primary" style="margin-top: 0.5rem">Send</button>
+          </section>
+
+          <section id="settings" class="dash-section" tabindex="-1">
+            <h2>Settings</h2>
+            <p>Manage profile, notifications, and security for your ⌘ Clay &amp; Kiln account.</p>
+            <div class="grid grid--2" style="margin-top: 1rem">
+              <article class="card">
+                <h3 class="card__title">Profile</h3>
+                <div class="field">
+                  <label for="set-name">Display name</label>
+                  <input id="set-name" type="text" value="Surya" />
+                </div>
+                <div class="field">
+                  <label for="set-email">Email</label>
+                  <input id="set-email" type="email" value="surya@example.com" />
+                </div>
+                <button type="button" class="btn btn--primary btn--block">Save profile</button>
+              </article>
+              <article class="card">
+                <h3 class="card__title">Notifications</h3>
+                <label style="display: flex; align-items: center; gap: 0.5rem; margin-bottom: 0.75rem; cursor: pointer; text-align: start">
+                  <input type="checkbox" checked /> Email · kiln reminders
+                </label>
+                <label style="display: flex; align-items: center; gap: 0.5rem; margin-bottom: 0.75rem; cursor: pointer; text-align: start">
+                  <input type="checkbox" checked /> SMS · class cancellations
+                </label>
+                <label style="display: flex; align-items: center; gap: 0.5rem; cursor: pointer; text-align: start">
+                  <input type="checkbox" /> Marketing · workshops &amp; events
+                </label>
+                <button type="button" class="btn btn--secondary btn--block" style="margin-top: 1rem">Save preferences</button>
+              </article>
+            </div>
+            <article class="card" style="margin-top: 1rem">
+              <h3 class="card__title">Security</h3>
+              <p style="margin: 0 0 1rem; font-size: 0.95rem">Last password change · 3 months ago</p>
+              <button type="button" class="btn btn--secondary">Change password</button>
+            </article>
+          </section>
+        </div>
+      </div>
+    </div>
+
+    <script src="js/main.js" defer></script>
+  </body>
+</html>
