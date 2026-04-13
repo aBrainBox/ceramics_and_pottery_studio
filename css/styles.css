@@ -301,6 +301,15 @@ p {
   margin-bottom: 1rem;
 }
 
+.feature-img {
+  width: 100%;
+  height: auto;
+  border-radius: var(--radius);
+  object-fit: cover;
+  box-shadow: var(--shadow-sm);
+}
+
+
 .card__title {
   font-family: var(--font-display);
   font-size: 1.2rem;
@@ -1042,6 +1051,12 @@ p {
     margin-right: 0;
   }
 
+  .dash-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 640px) {
   .dash-grid {
     grid-template-columns: 1fr;
   }
